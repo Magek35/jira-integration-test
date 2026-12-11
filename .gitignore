@@ -1,0 +1,17 @@
+# Бинарники
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Тесты и вывод
+*.test
+*.out
+
+# Зависимости
+vendor/
+
+# IDE
+.idea/
+.vscode/

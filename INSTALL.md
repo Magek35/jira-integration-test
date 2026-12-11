@@ -1,5 +1,3 @@
-<img width="1465" height="680" alt="image" src="https://github.com/user-attachments/assets/bbec1df4-4903-4ae8-919f-b0c02d7e2bc7" /># Инструкция по установке
-
 ## 1. Клонирование
 git clone https://github.com/Magek35/jira-integration-test
 cd jira-integration-test
